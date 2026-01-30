@@ -1,0 +1,97 @@
+<div class="ok-sidebar no-bg">
+                    <h3 class="sidebar-title red"><span class="circle"></span> Recent Updates</h3>
+                                                <div class="ok-news-post rtl-post-small">
+                                <a href="https://english.onlinekhabar.com/vehicles-gifted-by-india-for-the-election-photos.html" class="ok-post-image">
+                                    <img src="https://english.onlinekhabar.com/wp-content/uploads/2026/01/indian-help-nepal-election-1-1024x683-1.jpg" alt="Vehicles gifted by India for the election (Photos)" loading="lazy">
+                                </a>
+                                <div class="ok-post-contents">
+                                    <span class="tag-topic simple">Politics</span>
+                                    <h2>
+                                        <a href="https://english.onlinekhabar.com/vehicles-gifted-by-india-for-the-election-photos.html">Vehicles gifted by India for the election (Photos) </a>
+                                    </h2>
+                                    <div class="post-infos flx">
+
+                                        <span class="ok-post-hours">
+                                            <span>5 hours ago</span>
+                                        </span>
+
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="ok-news-post rtl-post-small">
+                                <a href="https://english.onlinekhabar.com/nepals-silent-health-crisis-chronic-sleep-deprivation.html" class="ok-post-image">
+                                    <img src="https://english.onlinekhabar.com/wp-content/uploads/2021/05/sleep-problem-150x150.jpg" alt="Nepal’s silent health crisis: Chronic sleep deprivation" loading="lazy">
+                                </a>
+                                <div class="ok-post-contents">
+                                    <span class="tag-topic simple">Blog</span>
+                                    <h2>
+                                        <a href="https://english.onlinekhabar.com/nepals-silent-health-crisis-chronic-sleep-deprivation.html">Nepal’s silent health crisis: Chronic sleep deprivation </a>
+                                    </h2>
+                                    <div class="post-infos flx">
+
+                                        <span class="ok-post-hours">
+                                            <span>6 hours ago</span>
+                                        </span>
+
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="ok-news-post rtl-post-small">
+                                <a href="https://english.onlinekhabar.com/18-new-members-elected-to-national-assembly.html" class="ok-post-image">
+                                    <img src="https://english.onlinekhabar.com/wp-content/uploads/2026/01/Rastriya-sabha.png" alt="18 new members elected to National Assembly" loading="lazy">
+                                </a>
+                                <div class="ok-post-contents">
+                                    <span class="tag-topic simple">Politics</span>
+                                    <h2>
+                                        <a href="https://english.onlinekhabar.com/18-new-members-elected-to-national-assembly.html">18 new members elected to National Assembly </a>
+                                    </h2>
+                                    <div class="post-infos flx">
+
+                                        <span class="ok-post-hours">
+                                            <span>8 hours ago</span>
+                                        </span>
+
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="ok-news-post rtl-post-small">
+                                <a href="https://english.onlinekhabar.com/pm-karki-insists-development-works-should-not-affect-religious-beliefs-cultural-heritages.html" class="ok-post-image">
+                                    <img src="https://english.onlinekhabar.com/wp-content/uploads/2026/01/Sushila-Karki-Nepal-Army-Security-1024x533-1.jpg" alt="PM Karki insists development works should not affect religious beliefs, cultural heritages" loading="lazy">
+                                </a>
+                                <div class="ok-post-contents">
+                                    <span class="tag-topic simple">Politics</span>
+                                    <h2>
+                                        <a href="https://english.onlinekhabar.com/pm-karki-insists-development-works-should-not-affect-religious-beliefs-cultural-heritages.html">PM Karki insists development works should not affect religious beliefs, cultural heritages </a>
+                                    </h2>
+                                    <div class="post-infos flx">
+
+                                        <span class="ok-post-hours">
+                                            <span>9 hours ago</span>
+                                        </span>
+
+                                    </div>
+                                </div>
+                            </div>
+                                                        <div class="ok-news-post rtl-post-small">
+                                <a href="https://english.onlinekhabar.com/gold-price-hits-rs-309-thousand-per-tola.html" class="ok-post-image">
+                                    <img src="https://english.onlinekhabar.com/wp-content/uploads/2024/04/Gold.jpg" alt="Gold price hits Rs 309,000 per tola" loading="lazy">
+                                </a>
+                                <div class="ok-post-contents">
+                                    <span class="tag-topic simple">Economy</span>
+                                    <h2>
+                                        <a href="https://english.onlinekhabar.com/gold-price-hits-rs-309-thousand-per-tola.html">Gold price hits Rs 309,000 per tola </a>
+                                    </h2>
+                                    <div class="post-infos flx">
+
+                                        <span class="ok-post-hours">
+                                            <span>9 hours ago</span>
+                                        </span>
+
+                                    </div>
+                                </div>
+                            </div>
+                            
+                    <div class="ok-btn-wrapper">
+                        <a href="/last-24-hours/" class="ok-btn primary">Updates from last 24 hours</a>
+                    </div>
+                </div>
